@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوحة تحكم الأدمن - Aya Elsayed</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>لوحة تحكم الأدمن</h1>
+</header>
+
+<main>
+    <section id="add-product">
+        <h2>إضافة منتج جديد</h2>
+        <input type="text" id="name" placeholder="اسم المنتج">
+        <input type="number" id="price" placeholder="السعر">
+        <input type="file" id="image" accept="image/*">
+        <input type="text" id="description" placeholder="الوصف">
+        <button id="add-btn">أضف المنتج</button>
+    </section>
+
+    <section id="product-list">
+        <h2>المنتجات الحالية</h2>
+        <div id="products"></div>
+    </section>
+</main>
+
+<script src="admin.js"></script>
+</body>
+</html>
